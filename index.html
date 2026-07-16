@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Milo × Growth Leads Proposal</title>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=Baloo+2:wght@600;700;800&display=swap');
 
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -38,8 +38,10 @@
     .hg{color:var(--gold-deep);font-weight:600}
 
     /* logos */
-    .logo-milo{font-family:'Poppins';font-size:1.4rem;font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,var(--milo-a),var(--milo-b));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-    .logo-gl{font-family:'Poppins';font-weight:700;color:var(--teal-deep);font-size:1.4rem;letter-spacing:-.03em}
+    .logo-milo{font-family:'Baloo 2',sans-serif;font-size:1.5rem;font-weight:800;letter-spacing:-.01em;background:linear-gradient(90deg,var(--milo-a),var(--milo-b));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+    .logo-gl{display:inline-flex;align-items:center;gap:8px}
+    .logo-gl svg{width:30px;height:30px;display:block;flex-shrink:0}
+    .logo-gl .gl-word{font-family:'Poppins';font-weight:700;color:#2B2D91;font-size:1.32rem;letter-spacing:-.01em;line-height:1}
     .logo-sep{color:var(--ink-mute);font-weight:400;font-size:1.1rem}
 
     /* HERO */
@@ -181,7 +183,10 @@
     <div class="hero-logos">
       <span class="logo-milo">Milo</span>
       <span class="logo-sep">×</span>
-      <span class="logo-gl">growthleads</span>
+      <span class="logo-gl">
+        <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="glg2" x1="14" y1="6" x2="26" y2="34" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#E21D9C"/><stop offset=".55" stop-color="#7A2AD8"/><stop offset="1" stop-color="#24B5E9"/></linearGradient></defs><path d="M12 8 L12 32 L32.5 20 Z" fill="url(#glg2)" stroke="url(#glg2)" stroke-width="4" stroke-linejoin="round"/><path d="M12 8 L22.5 13.7 L12 19.4 Z" fill="#F5B62F" stroke="#F5B62F" stroke-width="2.6" stroke-linejoin="round"/><path d="M12 20.6 L22.5 26.3 L12 32 Z" fill="#24B5E9" stroke="#24B5E9" stroke-width="2.6" stroke-linejoin="round"/></svg>
+        <span class="gl-word">Growth Leads</span>
+      </span>
     </div>
     <div class="hero-meta">Proposal · 15 July 2026</div>
     <h1>The report every department head pulls by hand, done in <span class="hl">seconds.</span></h1>
