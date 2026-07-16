@@ -140,6 +140,12 @@
     .pc-desc{position:relative;z-index:1;font-size:.82rem;line-height:1.55;color:var(--ink-soft);margin-top:16px;padding-top:16px;border-top:1px solid var(--teal-pale)}
     .price-card.featured .pc-desc{color:rgba(255,255,255,.8);border-top-color:rgba(255,255,255,.18)}
 
+    /* CTA BUTTON */
+    .trust-cta{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px}
+    .cta-btn{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(135deg,var(--teal) 0%,var(--teal-deep) 100%);color:#fff;border:none;border-radius:999px;padding:14px 30px;font-size:.95rem;font-weight:700;font-family:'Poppins';cursor:pointer;text-decoration:none;transition:transform .18s,box-shadow .18s;box-shadow:0 10px 24px rgba(11,140,128,.28)}
+    .cta-btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(11,140,128,.34)}
+    .trust-cta .cta-note{font-size:.8rem;color:var(--ink-mute);line-height:1.5;max-width:300px}
+
     /* STEPS */
     .steps-list{display:flex;flex-direction:column;gap:10px;margin-top:16px}
     .step-item{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:10px;border:1px solid var(--rule)}
@@ -247,7 +253,7 @@
     <div class="section-label">Security &amp; Compliance</div>
     <h2 class="section-title">Built for your seniors' key concern</h2>
     <p class="section-body">
-      Data security was flagged as the deciding factor for your senior stakeholders, and rightly so. Milo connects <strong>read-only</strong>, never writes back to your systems, and meets the standards an enterprise buyer expects. Everything here, certificates, reports and sub-processors, lives in our Trust Centre at <a href="https://trust.milo.ai/" target="_blank" rel="noopener" style="color:var(--teal-deep);font-weight:600;text-decoration:none">trust.milo.ai</a>, ready to share with your team ahead of a decision.
+      Data security was flagged as the deciding factor for your senior stakeholders, and rightly so. Milo connects <strong>read-only</strong>, never writes back to your systems, and meets the standards an enterprise buyer expects. Everything here, certificates, audit reports and sub-processors, lives in our Trust Centre, ready to share with your team ahead of a decision.
     </p>
     <div class="support-grid">
       <div class="support-card"><div class="support-icon">📄</div><h4>Mutual NDA</h4><p>Signed up front, before any data or product names are shared. Ready to review today.</p></div>
@@ -256,6 +262,10 @@
       <div class="support-card"><div class="support-icon">🔎</div><h4>Penetration tested</h4><p>Regular third-party pen testing. Summary reports available under NDA.</p></div>
       <div class="support-card"><div class="support-icon">🇪🇺</div><h4>GDPR &amp; EU hosting</h4><p>Fully GDPR compliant, with servers hosted in Frankfurt. Your data stays in the EU.</p></div>
       <div class="support-card"><div class="support-icon">👁️</div><h4>Read-only by design</h4><p>Milo reads your data to answer questions. It never modifies your source systems.</p></div>
+    </div>
+    <div class="trust-cta">
+      <a href="https://trust.milo.ai/" target="_blank" rel="noopener" class="cta-btn">🔒 Visit our Trust Centre →</a>
+      <span class="cta-note">Live certificates, audit reports and security documentation, shareable with your senior stakeholders.</span>
     </div>
     <div class="note">
       <h4>Permissions model</h4>
